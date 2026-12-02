@@ -1,25 +1,13 @@
-# Compiled binaries
-dfs
-*.out
-*.exe
-*.o
+# Build output
+/bin/
 
-# Node directories
-node_1/
-node_2/
-node_3/
-node_4/
-
-# Metadata
-metadata.txt
-
-# Downloaded files
-downloaded_*
+# Runtime data (default -data locations and the demo cluster)
+/data/
+/demo/
 
 # IDE and OS
 .vscode/
 .idea/
 *.swp
-*.swo
 *~
 .DS_Store
